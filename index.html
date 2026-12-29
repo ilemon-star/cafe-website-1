@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fern Lane Cafe</title>
 <meta name="description" content="Fern Lane Cafe, a neighbourhood cafe: slow coffee, warm bakes, opening hours, menu and where to find us.">
-<meta name="theme-color" content="#3f5a42">
+<meta name="theme-color" content="#1c1a15">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* Plan: quiet neighbourhood doorway. Arched hours board is the one signature; menu and footer stay calm. */
-:root{color-scheme:light;--oat:#f1ece0;--linen:#faf7ef;--moss:#3f5a42;--sage:#c9d1ba;--bark:#3a3228;--clay:#a8774f;--muted:#6b6154;
+:root{color-scheme:dark;--oat:#1c1a15;--linen:#23211b;--card:#2d2a22;--moss:#a9c49a;--sage:#2f3d2c;--bark:#ede7d9;--clay:#d8a87f;--muted:#bab19f;--forest:#263427;
 --display:'Young Serif',Georgia,serif;--body:'Figtree',system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -39,7 +39,7 @@ nav ul a{text-decoration:none;font-weight:500}
 .door h2{font-size:1.6rem;margin-bottom:6px}
 .status{min-height:1.7em;font-weight:600;color:var(--moss);margin-bottom:14px}
 .hours{list-style:none;text-align:left}
-.hours li{display:flex;font-size:1rem;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 4px;border-top:1px solid rgba(58,50,40,.2);font-variant-numeric:tabular-nums}
+.hours li{display:flex;font-size:1rem;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 4px;border-top:1px solid rgba(237,231,217,.2);font-variant-numeric:tabular-nums}
 .hours li.today{font-weight:600}
 @media(max-width:780px){.hero{grid-template-columns:1fr;gap:56px;padding-top:32px;padding-bottom:72px}.door{max-width:420px;width:100%;justify-self:center;padding-left:22px;padding-right:22px}}
 </style>
@@ -55,9 +55,9 @@ nav ul a{text-decoration:none;font-weight:500}
 <a class="btn" href="#menu">See what's cooking</a>
 </div>
 <div class="door">
-<svg viewBox="0 0 100 100" fill="none" stroke="#3f5a42" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M24 52h44v14a18 18 0 0 1-18 18h-8a18 18 0 0 1-18-18z" fill="#faf7ef"/><path d="M68 57h5a9 9 0 0 1 0 18h-7"/><path d="M16 92h62"/>
-<path d="M46 42c-8-8 7-13 0-25"/><path d="M46 24c6-9 15-8 19-7-2 8-10 12-19 7z" fill="#3f5a42"/></svg>
+<svg viewBox="0 0 100 100" fill="none" stroke="#a9c49a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M24 52h44v14a18 18 0 0 1-18 18h-8a18 18 0 0 1-18-18z" fill="#23211b"/><path d="M68 57h5a9 9 0 0 1 0 18h-7"/><path d="M16 92h62"/>
+<path d="M46 42c-8-8 7-13 0-25"/><path d="M46 24c6-9 15-8 19-7-2 8-10 12-19 7z" fill="#a9c49a"/></svg>
 <h2>Opening hours</h2>
 <div class="status" id="status" aria-live="polite"></div>
 <ul class="hours">
@@ -74,8 +74,8 @@ nav ul a{text-decoration:none;font-weight:500}
 #menu h2{font-size:clamp(2.2rem,5vw,3.2rem);color:var(--moss)}
 .intro{color:var(--muted);margin:12px 0 56px;max-width:48ch}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;list-style:none}
-.card{background:var(--oat);border-radius:18px;padding:32px 28px;display:flex;flex-direction:column;gap:12px}
-.card small{color:var(--clay);filter:brightness(.8);font-weight:600;font-size:.9rem}
+.card{background:var(--card);border-radius:18px;padding:32px 28px;display:flex;flex-direction:column;gap:12px}
+.card small{color:var(--clay);font-weight:600;font-size:.9rem}
 .card h3{font-size:1.5rem}
 .card p{color:var(--muted)}
 .price{margin-top:auto;padding-top:16px;border-top:1px solid var(--sage);color:var(--moss);font-weight:600;font-variant-numeric:tabular-nums}
@@ -98,8 +98,8 @@ nav ul a{text-decoration:none;font-weight:500}
 </main>
 
 <style>
-footer{background:var(--moss);color:var(--linen);padding:88px 0 40px}
-footer a{color:var(--linen)}
+footer{background:var(--forest);color:var(--bark);padding:88px 0 40px}
+footer a{color:var(--bark)}
 .cols{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
 footer h2{font-size:2rem;margin-bottom:16px}
 address{font-style:normal}
