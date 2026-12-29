@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fern Lane Cafe</title>
+<meta name="description" content="Fern Lane Cafe, a neighbourhood cafe: slow coffee, warm bakes, opening hours, menu and where to find us.">
+<meta name="theme-color" content="#3f5a42">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Plan: quiet neighbourhood doorway. Arched hours board is the one signature; menu and footer stay calm. */
+:root{color-scheme:light;--oat:#f1ece0;--linen:#faf7ef;--moss:#3f5a42;--sage:#c9d1ba;--bark:#3a3228;--clay:#a8774f;--muted:#6b6154;
+--display:'Young Serif',Georgia,serif;--body:'Figtree',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--oat);color:var(--bark);font:400 1.0625rem/1.65 var(--body)}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.12;text-wrap:balance}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+a{color:var(--moss)}
+a:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav.wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:24px;padding-bottom:24px}
+.brand{font-family:var(--display);font-size:1.15rem;text-decoration:none;color:var(--bark)}
+nav ul{display:flex;gap:28px;list-style:none}
+nav ul a{text-decoration:none;font-weight:500}
+.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:64px;align-items:center;padding-top:56px;padding-bottom:112px}
+.hero h1{font-size:clamp(2.75rem,6vw,4.625rem);color:var(--moss)}
+.hero p{max-width:30ch;margin:28px 0 36px;font-size:1.2rem;color:var(--muted)}
+.btn{display:inline-block;background:var(--moss);color:var(--linen);padding:14px 30px;border-radius:999px;text-decoration:none;font-weight:600}
+.btn:hover{background:var(--bark)}
+.door{background:var(--sage);border-radius:999px 999px 18px 18px;padding:52px 34px 36px;text-align:center}
+.door svg{width:104px;height:104px;margin-bottom:12px}
+.door h2{font-size:1.6rem;margin-bottom:6px}
+.status{min-height:1.7em;font-weight:600;color:var(--moss);margin-bottom:14px}
+.hours{list-style:none;text-align:left}
+.hours li{display:flex;font-size:1rem;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 4px;border-top:1px solid rgba(58,50,40,.2);font-variant-numeric:tabular-nums}
+.hours li.today{font-weight:600}
+@media(max-width:780px){.hero{grid-template-columns:1fr;gap:56px;padding-top:32px;padding-bottom:72px}.door{max-width:420px;width:100%;justify-self:center;padding-left:22px;padding-right:22px}}
+</style>
+<header>
+<nav class="wrap" aria-label="Main">
+<a class="brand" href="#">Fern Lane Cafe</a>
+<ul><li><a href="#menu">Menu</a></li><li><a href="#visit">Visit</a></li></ul>
+</nav>
+<div class="wrap hero">
+<div>
+<h1>Fern Lane Cafe</h1>
+<p>Slow coffee, warm bakes and a seat by the window. Stay as long as your cup lasts, and a little longer.</p>
+<a class="btn" href="#menu">See what's cooking</a>
+</div>
+<div class="door">
+<svg viewBox="0 0 100 100" fill="none" stroke="#3f5a42" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M24 52h44v14a18 18 0 0 1-18 18h-8a18 18 0 0 1-18-18z" fill="#faf7ef"/><path d="M68 57h5a9 9 0 0 1 0 18h-7"/><path d="M16 92h62"/>
+<path d="M46 42c-8-8 7-13 0-25"/><path d="M46 24c6-9 15-8 19-7-2 8-10 12-19 7z" fill="#3f5a42"/></svg>
+<h2>Opening hours</h2>
+<div class="status" id="status" aria-live="polite"></div>
+<ul class="hours">
+<li data-d="1,2,3,4,5"><span>Monday to Friday</span><span>7.30am – 5pm</span></li>
+<li data-d="6"><span>Saturday</span><span>8am – 6pm</span></li>
+<li data-d="0"><span>Sunday</span><span>8am – 3pm</span></li>
+</ul>
+</div>
+</div>
+</header>
+
+<style>
+#menu{background:var(--linen);padding:104px 0}
+#menu h2{font-size:clamp(2.2rem,5vw,3.2rem);color:var(--moss)}
+.intro{color:var(--muted);margin:12px 0 56px;max-width:48ch}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;list-style:none}
+.card{background:var(--oat);border-radius:18px;padding:32px 28px;display:flex;flex-direction:column;gap:12px}
+.card small{color:var(--clay);filter:brightness(.8);font-weight:600;font-size:.9rem}
+.card h3{font-size:1.5rem}
+.card p{color:var(--muted)}
+.price{margin-top:auto;padding-top:16px;border-top:1px solid var(--sage);color:var(--moss);font-weight:600;font-variant-numeric:tabular-nums}
+@media(max-width:860px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:580px){.grid{grid-template-columns:1fr}#menu{padding:72px 0}}
+</style>
+<main id="menu">
+<div class="wrap">
+<h2>On the menu</h2>
+<p class="intro">A short list, made fresh each morning. Ask us what just came out of the oven.</p>
+<ul class="grid">
+<li class="card"><small>Coffee</small><h3>House flat white</h3><p>Our everyday blend with silky milk. Oat milk is always welcome.</p><div class="price">S$5.50</div></li>
+<li class="card"><small>Tea</small><h3>Lemongrass and ginger</h3><p>A pot of bright, soothing tea, made for unhurried afternoons.</p><div class="price">S$6.00</div></li>
+<li class="card"><small>Bakery</small><h3>Cardamom bun</h3><p>Soft, buttery and lightly spiced. Best eaten warm.</p><div class="price">S$5.00</div></li>
+<li class="card"><small>Breakfast</small><h3>Mushrooms on sourdough</h3><p>Garlic mushrooms, herbed ricotta and thick toast.</p><div class="price">S$14.00</div></li>
+<li class="card"><small>Lunch</small><h3>Soup of the day</h3><p>Slow-simmered vegetables with a slice of bread and salted butter.</p><div class="price">S$11.00</div></li>
+<li class="card"><small>Sweet</small><h3>Banana walnut loaf</h3><p>A generous slice, toasted on request.</p><div class="price">S$6.50</div></li>
+</ul>
+</div>
+</main>
+
+<style>
+footer{background:var(--moss);color:var(--linen);padding:88px 0 40px}
+footer a{color:var(--linen)}
+.cols{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
+footer h2{font-size:2rem;margin-bottom:16px}
+address{font-style:normal}
+.fine{margin-top:64px;padding-top:24px;border-top:1px solid rgba(250,247,239,.3);font-size:.9rem}
+</style>
+<footer id="visit">
+<div class="wrap">
+<div class="cols">
+<div><h2>Come say hello</h2><p>Walk-ins welcome. Bring a book, a friend or the dog for an outdoor table.</p></div>
+<address>Fern Lane Cafe<br>12 Fern Lane<br>Singapore 000000<br><br>+65 0000 0000</address>
+</div>
+<p class="fine">Sample site: the name, address, phone, hours, menu and prices are placeholders.</p>
+</div>
+</footer>
+
+<script>
+(function(){
+var p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Singapore',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),m=+p.hour*60+ +p.minute;
+var h=d===0?[480,900]:d===6?[480,1080]:[450,1020];
+document.getElementById('status').textContent=m>=h[0]&&m<h[1]?'Open now':'Closed right now';
+document.querySelectorAll('.hours li').forEach(function(l){if(l.dataset.d.split(',').indexOf(String(d))>-1)l.classList.add('today')});
+})();
+</script>
+</body>
+</html>
